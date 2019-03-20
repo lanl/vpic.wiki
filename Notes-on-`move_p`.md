@@ -8,6 +8,15 @@ The frequency of the crossing is heavily input deck dependent.
 
 For rough calculations, we typically expected that around 5-10% of particles will cross a cell in a timestep (i.e. that is the exception, not the norm.), but it can be much higher for highly structured decks with fast moving particles. Within `move_p`, each subsequent loop iteration becoming increasingly less likely, as it represents the case where particles cross increasingly more cells. 
 
+## 2D LPI Deck
+
+Below are some sample numbers for a simple 2D lpi deck, with 26,984,448 particles and 52,704 cells (total), running for 20 steps.
+
+- 1 iterations: 4.9% 
+- 2 iterations: 0.1%
+- 3 iterations: <0.1%
+- 4 iterations: 0.0%
+- 5 iterations: 0.0%  (very rare, represents shooting a corner in 3D which does not happen in this structured problem)
 
 ## Harris Deck
 
