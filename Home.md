@@ -21,6 +21,17 @@ Sauppe, J. P., & Daughton, W. (2018). Kinetic-scale flux rope reconnection in pe
 **ASA MMS mission observations:**
 Wetherton, B. A., Egedal, J., Lê, A., & Daughton, W. (2019). Validation of anisotropic electron fluid closure through in situ spacecraft observations of magnetic reconnection. Geophysical Research Letters, 46(12), 6223-6229.
 
+## Code Features:
+
+- Supported Particle Boundary Conditions: periodic, reflecting, absorbing, maxwellian (not included in release), and custom.
+- Particle sorting: In- and out-of- place
+- Collisions (binary/unary): Takizuka-abe, large_angle_coulomb, langevin, hardsphere
+- Divergence cleaning
+- Custom particle injection
+- Custom current injection
+- Custom field injection
+- User provided diagnostics
+
 ## Other Documentation: 
 
 The following sections contains some interesting reading: 
