@@ -27,3 +27,5 @@ The following sections contains some interesting reading:
 - [Compiler Flags](https://github.com/lanl/vpic/wiki/Compiler-Flags)
 - [Functionality Wishlist](https://github.com/lanl/vpic/wiki/Wishlist)
 - [FAQ](https://github.com/lanl/vpic/wiki/FAQ)
+
+If you have any additional you think should be shown on this page, please create an issue or contact @rfbird
