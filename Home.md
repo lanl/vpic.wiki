@@ -20,7 +20,7 @@ Endrizzi, D., Forest, C., Stanier, A., Egedal, J., & Olson, J. (2018). Theta Pin
 **LAPD (UCLA):**
 Sauppe, J. P., & Daughton, W. (2018). Kinetic-scale flux rope reconnection in periodic and line-tied geometries. Physics of Plasmas, 25(1), 012901.
 
-**ASA MMS mission observations:**
+**MMS mission observations (NASA):**
 Wetherton, B. A., Egedal, J., Lê, A., & Daughton, W. (2019). Validation of anisotropic electron fluid closure through in situ spacecraft observations of magnetic reconnection. Geophysical Research Letters, 46(12), 6223-6229.
 
 ## Code Features:
