@@ -21,6 +21,8 @@ Sauppe, J. P., & Daughton, W. (2018). Kinetic-scale flux rope reconnection in pe
 **ASA MMS mission observations:**
 Wetherton, B. A., Egedal, J., Lê, A., & Daughton, W. (2019). Validation of anisotropic electron fluid closure through in situ spacecraft observations of magnetic reconnection. Geophysical Research Letters, 46(12), 6223-6229.
 
+## Other Documentation: 
+
 The following sections contains some interesting reading: 
 - [Compiler Flags](https://github.com/lanl/vpic/wiki/Compiler-Flags)
 - [Functionality Wishlist](https://github.com/lanl/vpic/wiki/Wishlist)
