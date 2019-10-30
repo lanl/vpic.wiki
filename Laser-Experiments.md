@@ -1,8 +1,6 @@
-# Laser Experiments
+A none exhaustive list of the laser experiments simulated using VPIC:
 
-**A none exhaustive list of the laser experiments simulated using VPIC:**
-
-Long pulse laser-plasma interaction for ICF (Trident, Jupiter, Omega and NIF lasers): 
+**Long pulse laser-plasma interaction for ICF (Trident, Jupiter, Omega and NIF lasers):**
 
 JL Kline, DS Montgomery, L Yin, DF DuBois, BJ Albright, B Bezzerides, JA Cobble, ES Dodd, DF DuBois, JC Fernández, RP Johnson, JM Kindel, HA Rose, HX Vu, W Daughton, "Different k lambda-Debye regimes for nonlinear effects on Langmuir waves,” Physics of Plasmas 13, 055906 (2006). 
 
