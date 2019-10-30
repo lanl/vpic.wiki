@@ -1,6 +1,6 @@
-A none exhaustive list of the laser experiments simulated using VPIC:
+A none exhaustive list of the laser experiments simulated using VPIC
 
-**Long pulse laser-plasma interaction for ICF (Trident, Jupiter, Omega and NIF lasers):**
+## Long pulse laser-plasma interaction for ICF (Trident, Jupiter, Omega and NIF lasers): 
 
 JL Kline, DS Montgomery, L Yin, DF DuBois, BJ Albright, B Bezzerides, JA Cobble, ES Dodd, DF DuBois, JC Fernández, RP Johnson, JM Kindel, HA Rose, HX Vu, W Daughton, "Different k lambda-Debye regimes for nonlinear effects on Langmuir waves,” Physics of Plasmas 13, 055906 (2006). 
 
@@ -15,7 +15,7 @@ John L Kline, David S Montgomery, C Rousseaux, SD Baton, V Tassin, RA Hardin, KA
 JL Kline, DS Montgomery, L Yin, RA Hardin, KA Flippo, T Shimada, RP Johnson, HA Rose, BJ Albright, "Investigation of laser plasma instabilities using picosecond laser pulses,” Journal of Physics: Conference Series 112, 002042 (2008). 
 
 
-**Short pulse laser-plasma interaction for ion acceleration, radiation sources, and fast ignition (Trident, LULI, Texas Petawatt):**
+## Short pulse laser-plasma interaction for ion acceleration, radiation sources, and fast ignition (Trident, LULI, Texas Petawatt):
 
 Andreas Henig, Daniel Kiefer, K Markey, DC Gautier, KA Flippo, S Letzring, RP Johnson, T Shimada, L Yin, BJ Albright, KJ Bowers, JC Fernández, Sergey G Rykovanov, H-C Wu, M Zepf, Daniel Jung, V Kh Liechtenstein, Joerg Schreiber, Dietrich Habs, BM Hegelich, "Enhanced laser-driven ion acceleration in the relativistic transparency regime,” Physical Review Letters 103, 045002 (2009)
 
