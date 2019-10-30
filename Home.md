@@ -43,7 +43,7 @@ Wetherton, B. A., Egedal, J., Lê, A., & Daughton, W. (2019). Validation of anis
 
 J. Egedal, J. Ng, A. Le, W. Daughton, B. Wetherton, and J. Dorelli, Pressure Tensor Elements Breaking the Frozen-In Law During Reconnection in Earth’s Magnetotail, Phys. Rev. Lett, in press, 2019
 
-[[more]](https://github.com/lanl/vpic/wiki/NASA-MMS)
+[[more]](https://github.com/lanl/vpic/wiki/NASA-MMS-Observations)
 
 ## Code Features:
 
