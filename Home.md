@@ -4,7 +4,19 @@ Welcome to the VPIC wiki.
 
 This is very much a work in progress, but best efforts will be made to ensure it contains useful information and is kept up to date.
 
-## Simulated Devices
+## Simulated Devices and Experiments
+
+**Long pulse laser-plasma interaction for ICF (Trident, Jupiter, Omega and NIF lasers):**
+
+DS Montgomery, Brian James Albright, DH Barnak, Po-Yu Chang, JR Davies, G Fiksel, DH Froula, JL Kline, MJ MacDonald, AB Sefkow, L Yin, R Betti, "Use of external magnetic fields in hohlraum plasmas to improve laser-coupling,” Physics of Plasmas 22, 010703 (2015). 
+
+RK Kirkwood, Y Ping, SC Wilks, N Meezan, P Michel, E Williams, D Clark, L Suter, O Landen, Nathaniel J Fisch, EJ Valeo, V Malkin, D Turnbull, S Suckewer, J Wurtele, TL Wang, SF Martins, C Joshi, L Yin, BJ Albright, HA Rose, KJ Bowers, "Observation of amplification of light by Langmuir waves and its saturation on the electron kinetic timescale,” Journal of Plasma Physics 77, 521 (2011). 
+
+**Short pulse laser-plasma interaction for ion acceleration, radiation sources, and fast ignition (Trident, LULI, Texas Petawatt):**
+
+D Jung, L Yin, BJ Albright, DC Gautier, S Letzring, B Dromey, M Yeung, Rainer Hörlein, R Shah, S Palaniyappan, K Allinger, Jörg Schreiber, KJ Bowers, HC Wu, JC Fernandez, Dietrich Habs, BM Hegeloch, "Efficient carbon ion beam generation from laser-driven volume acceleration,” New Journal of Physics 15, 023007 (2013). 
+
+Sasi Palaniyappan, B Manuel Hegelich, Hui-Chun Wu, Daniel Jung, Donald C Gautier, Lin Yin, Brian J Albright, Randall P Johnson, Tsutomu Shimada, Samuel Letzring, Dustin T Offermann, Jun Ren, Chengkun Huang, Rainer Hörlein, Brendan Dromey, Juan C Fernandez, Rahul C Shah, "Dynamics of relativistic transparency and optical shuttering in expanding overdose plasmas,” Nature Physics 8, 763 (2012). 
 
 **MRX (PPPL):**
 Roytershteyn, V., Daughton, W., Dorfman, S., Ren, Y., Ji, H., Yamada, M., ... & Bowers, K. J. (2010). Driven magnetic reconnection near the Dreicer limit. Physics of Plasmas, 17(5), 055706.
