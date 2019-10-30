@@ -27,8 +27,6 @@ Sasi Palaniyappan, B Manuel Hegelich, Hui-Chun Wu, Daniel Jung, Donald C Gautier
 Roytershteyn, V., Daughton, W., Dorfman, S., Ren, Y., Ji, H., Yamada, M., ... & Bowers, K. J. (2010). Driven magnetic reconnection near the Dreicer limit. Physics of Plasmas, 17(5), 055706.
 Roytershteyn, V., Dorfman, S., Daughton, W., Ji, H., Yamada, M., & Karimabadi, H. (2013). Electromagnetic instability of thin reconnection layers: Comparison of three-dimensional simulations with MRX observations. Physics of Plasmas, 20(6), 061212.
 
-[[more]](https://github.com/lanl/vpic/wiki/Princeton-MRX)
-
 ### FLARE (PPPL):
 Stanier, A., Daughton, W., Le, A., Li, X., & Bird, R. (2019). Influence of 3D plasmoid dynamics on the transition from collisional to kinetic reconnection. Physics of Plasmas, 26(7), 072121.
 
