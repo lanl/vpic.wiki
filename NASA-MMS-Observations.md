@@ -1,5 +1,3 @@
-## NASA MMS Observations:
-
 J. Egedal, J. Ng, A. Le, W. Daughton, B. Wetherton, and J. Dorelli, Pressure Tensor Elements Breaking the Frozen-In Law During Reconnection in Earth’s Magnetotail, Phys. Rev. Lett, in press, 2019
 
 B.A. Wetherson, J. Egedal, A. Le, W. Daughton, Validation of anisotropic electron fluid closure through in situ spacecraft observations of magnetic reconnection, Geophys. Res. Lett 46, 2019; https://doi.org/10.1029/2019GL083119
