@@ -12,7 +12,7 @@ DS Montgomery, Brian James Albright, DH Barnak, Po-Yu Chang, JR Davies, G Fiksel
 
 RK Kirkwood, Y Ping, SC Wilks, N Meezan, P Michel, E Williams, D Clark, L Suter, O Landen, Nathaniel J Fisch, EJ Valeo, V Malkin, D Turnbull, S Suckewer, J Wurtele, TL Wang, SF Martins, C Joshi, L Yin, BJ Albright, HA Rose, KJ Bowers, "Observation of amplification of light by Langmuir waves and its saturation on the electron kinetic timescale,” Journal of Plasma Physics 77, 521 (2011). 
 
-[[more]](laser_experiments)
+[[more]](https://github.com/lanl/vpic/wiki/Laser-Experiments#long-pulse-laser-plasma-interaction-for-icf-trident-jupiter-omega-and-nif-lasers)
 
 **Short pulse laser-plasma interaction for ion acceleration, radiation sources, and fast ignition (Trident, LULI, Texas Petawatt):**
 
@@ -20,7 +20,7 @@ D Jung, L Yin, BJ Albright, DC Gautier, S Letzring, B Dromey, M Yeung, Rainer H�
 
 Sasi Palaniyappan, B Manuel Hegelich, Hui-Chun Wu, Daniel Jung, Donald C Gautier, Lin Yin, Brian J Albright, Randall P Johnson, Tsutomu Shimada, Samuel Letzring, Dustin T Offermann, Jun Ren, Chengkun Huang, Rainer Hörlein, Brendan Dromey, Juan C Fernandez, Rahul C Shah, "Dynamics of relativistic transparency and optical shuttering in expanding overdose plasmas,” Nature Physics 8, 763 (2012). 
 
-[[more]](laser_experiments)
+[[more]](https://github.com/lanl/vpic/wiki/Laser-Experiments#short-pulse-laser-plasma-interaction-for-ion-acceleration-radiation-sources-and-fast-ignition-trident-luli-texas-petawatt)
 
 **MRX (PPPL):**
 Roytershteyn, V., Daughton, W., Dorfman, S., Ren, Y., Ji, H., Yamada, M., ... & Bowers, K. J. (2010). Driven magnetic reconnection near the Dreicer limit. Physics of Plasmas, 17(5), 055706.
