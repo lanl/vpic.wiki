@@ -1,4 +1,4 @@
-NASA MMS Observations:
+## NASA MMS Observations:
 
 J. Egedal, J. Ng, A. Le, W. Daughton, B. Wetherton, and J. Dorelli, Pressure Tensor Elements Breaking the Frozen-In Law During Reconnection in Earth’s Magnetotail, Phys. Rev. Lett, in press, 2019
 
