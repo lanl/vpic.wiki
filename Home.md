@@ -56,6 +56,10 @@ J. Egedal, J. Ng, A. Le, W. Daughton, B. Wetherton, and J. Dorelli, Pressure Ten
 - Custom field injection
 - User provided diagnostics
 
+## Summary of Input Deck Features
+
+The input deck of VPIC is very powerful, and lets you insert arbitrary C++ code. Many of the features are documented [here](Input-Decks).
+
 ## Other Documentation: 
 
 The following sections contains some interesting reading: 
