@@ -22,6 +22,14 @@ The user is then expected to:
 - Set domain boundary conditions (`set_domain_field_bc`, `set_domain_particle_bc`)
 - Set simulation specific variables, such as `num_step`.
 
+Upon completion of the initialization, the following occurs:                  
+- The synchronization error (tang E, norm B) is computed between domains and tang E / norm B are synchronized by averaging where discrepancies are encountered.                                                            
+- The initial divergence error of the magnetic field is computed and one pass of cleaning is done (for good measure)                             
+- The bound charge density necessary to give the simulation an initially clean divergence e is computed.                                             
+- The particle momentum is uncentered from u_0 to u_{-1/2}                    
+- The user diagnostics are called on the initial state                        
+- The physics loop is started   
+
 ### Diagnostics (`begin_diagnostics`)
 
 This is the chance for users to add custom code which may run at the end of every simulation step. Common tasks include dumping data to disk for offline analysis (`dump_particles`, `dump_fields`, `dump_hydro`), invoking checkpointing or performing custom analysis or computation. Many users draft initial code functionality here, which can then be integrated into the main code for us by all. 
