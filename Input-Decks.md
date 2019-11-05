@@ -23,7 +23,13 @@ The user is then expected to:
 
 ### Diagnostics (`begin_diagnostics`)
 
+This is the chance for users to add custom code which may run at the end of every simulation step. Common tasks include dumping data to disk for offline analysis (`dump_particles`, `dump_fields`, `dump_hydro`), invoking checkpointing or performing custom analysis or computation. Many users draft initial code functionality here, which can then be integrated into the main code for us by all. 
+
 ### Globals (`begin_globals`)
+
+Globals give the user to have custom variables that can be used throughout the input deck, and are preserved across restarts. Variables are typically set during user initialization.  
+
+The code currently stores these globals using type-punning, up to a size of `USER_GLOBAL_SIZE` (currently 16k bytes). Storing more than this in very unlikely, but could cause unexpected behavior.  
 
 ### Custom Particle Injection (`begin_particle_injection`)
 
