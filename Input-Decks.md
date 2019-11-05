@@ -68,6 +68,10 @@ The second as convenience functions for users, which do nothing unless explicitl
   int particle_interval;          
 ```
 
-## How it works
+### Checkpointing 
+
+VPIC can fully checkpoint and restore, but only does so if the user instructs it to using the input deck (even if the above `checkpt_interval` is set, a user still has to process that manually). One can do this by calling `checkpt()` with a desired filename and an optional tag.
+
+## How deck parsing and compiling works
 
 Each of the above functions (`begin_xxx`) is really a C pre-processor macro which expands to be a named member function of the `vpic_simulation` class (see `.deck/wrapper.h`). When the input deck is compiled against the core vpic library, the code inside the input deck is inserted as the body of those member functions. If for example you wanted to see when and where in the code `begin_initialization` is called, you must first determine that it really aliases `vpic_simulation::user_initialization`, and instead see where that is used.
