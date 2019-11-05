@@ -34,9 +34,17 @@ The code currently stores these globals using type-punning, up to a size of `USE
 
 ### Custom Particle Injection (`begin_particle_injection`)
 
+Particle injection allows the user to add new particles during a time-step, after the particle advance, but before the field solve. This is useful to do something like simulation a particle beam that continues throughout the simulation. 
+
 ### Custom Current Injection (`begin_current_injection`)
 
+Allows the user to inject current after `jf` is synchronized and before the fields are advanced. At this point, the particle currents are known at jf_{1/2} and it is the users responsibility to insure injected currents are consistent across domains.  
+
+If the user wants to inject current and retain the ability to correct clean the field divergence, then the user must also update `rhob` according to `rhob_1 = rhob_0 + div juser_{1/2}`        
+
 ### Custom Field Injection (`begin_field_injection`)
+
+Allows the user to inject custom fields after the fields have been advanced, where `E` is at `t=1` and `B` is at `t=1/2`
 
 ### Custom Particle Collisions (`begin_particle_collisions`)
 
