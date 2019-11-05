@@ -27,7 +27,7 @@ This is the chance for users to add custom code which may run at the end of ever
 
 ### Globals (`begin_globals`)
 
-Globals give the user to have custom variables that can be used throughout the input deck, and are preserved across restarts. Variables are typically set during user initialization.  
+Globals give the user to have custom variables that can be used throughout the input deck, and are preserved across restarts. Variables are typically set during user initialization, but can be set anywhere as appropriate. 
 
 The code currently stores these globals using type-punning, up to a size of `USER_GLOBAL_SIZE` (currently 16k bytes). Storing more than this in very unlikely, but could cause unexpected behavior.  
 
