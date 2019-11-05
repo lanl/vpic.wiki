@@ -20,6 +20,7 @@ The user is then expected to:
 - Load the initial field (`define_field_array()`, `set_region_field()`)
 - Insert the default particle populations (`inject_particle()`)
 - Set domain boundary conditions (`set_domain_field_bc`, `set_domain_particle_bc`)
+- Set simulation specific variables, such as `num_step`.
 
 ### Diagnostics (`begin_diagnostics`)
 
@@ -38,6 +39,27 @@ The code currently stores these globals using type-punning, up to a size of `USE
 ### Custom Field Injection (`begin_field_injection`)
 
 ### Custom Particle Collisions (`begin_particle_collisions`)
+
+### Special Variables
+
+As the input deck is part of the `vpic_simulation` class, it has access to both read and write variables inside the class, as well as call any functions. As such, there are a few "special" variables a user is expected/able to set, including:
+
+```
+  int verbose;              // Should system be verbose                            
+  int num_step;             // Number of steps to take                             
+  int num_comm_round;       // Num comm round                                      
+  int status_interval;      // How often to print status messages                  
+  int clean_div_e_interval; // How often to clean div e                            
+  int num_div_e_round;      // How many clean div e rounds per div e interval   
+  int clean_div_b_interval; // How often to clean div b                            
+  int num_div_b_round;      // How many clean div b rounds per div b interval   
+  int sync_shared_interval; // How often to synchronize shared faces               
+  double quota;                                                                    
+  int checkpt_interval;                                                            
+  int hydro_interval;                                                              
+  int field_interval;                                                              
+  int particle_interval;          
+```
 
 ## How it works
 
