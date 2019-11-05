@@ -48,6 +48,10 @@ Allows the user to inject custom fields after the fields have been advanced, whe
 
 ### Custom Particle Collisions (`begin_particle_collisions`)
 
+WARNING: Users looking to do collisions should first see if the inbuilt collision operator can meet their needs, this section of the input deck is only for custom collisions (which are applied after the in-built collisions). 
+
+Users can apply a custom iterate over particle species to manually perform collisions after the sort and before the particle advance 
+
 ### Special Variables
 
 As the input deck is part of the `vpic_simulation` class, it has access to both read and write variables inside the class, as well as call any functions. As such, there are a few "special" variables a user is expected/able to set. 
