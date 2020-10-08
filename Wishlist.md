@@ -6,7 +6,6 @@ Below is a list of features that have been discussed as desirable, but (as of th
 3) Remove `void` casts throughout the code
 4) Extended support for particle shapes / higher order particles
 5) Increase testing and code coverage 
-6) Parallelization of `hydro_p` routines
 7) Parallelization of `rho_p` routines
 8) A system to track performance regressions
 9) Appropriate documentations
